@@ -1,0 +1,1 @@
+{"name":"MangaK_zeus","description":"Extension that pulls manga from MangaK","version":"1.0.2","icon":"icon.png","language":"en","contentRating":"MATURE","capabilities":[1,4,64,32],"badges":[{"label":"18+","textColor":"#000000","backgroundColor":"#ffd60a"}],"developers":[{"name":"zeus"}],"id":"MangaK_zeus"}
